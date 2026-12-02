@@ -1,0 +1,242 @@
+[
+ {
+  "nameAr": "مكة المكرمة",
+  "countryCode": "SA",
+  "lat": 21.4225,
+  "lng": 39.8262
+ },
+ {
+  "nameAr": "المدينة المنورة",
+  "countryCode": "SA",
+  "lat": 24.4672,
+  "lng": 39.6111
+ },
+ {
+  "nameAr": "الرياض",
+  "countryCode": "SA",
+  "lat": 24.7136,
+  "lng": 46.6753
+ },
+ {
+  "nameAr": "جدة",
+  "countryCode": "SA",
+  "lat": 21.4858,
+  "lng": 39.1925
+ },
+ {
+  "nameAr": "الدمام",
+  "countryCode": "SA",
+  "lat": 26.4207,
+  "lng": 50.0888
+ },
+ {
+  "nameAr": "القاهرة",
+  "countryCode": "EG",
+  "lat": 30.0444,
+  "lng": 31.2357
+ },
+ {
+  "nameAr": "الإسكندرية",
+  "countryCode": "EG",
+  "lat": 31.2001,
+  "lng": 29.9187
+ },
+ {
+  "nameAr": "دبي",
+  "countryCode": "AE",
+  "lat": 25.2048,
+  "lng": 55.2708
+ },
+ {
+  "nameAr": "أبو ظبي",
+  "countryCode": "AE",
+  "lat": 24.4539,
+  "lng": 54.3773
+ },
+ {
+  "nameAr": "الدوحة",
+  "countryCode": "QA",
+  "lat": 25.2854,
+  "lng": 51.531
+ },
+ {
+  "nameAr": "الكويت",
+  "countryCode": "KW",
+  "lat": 29.3759,
+  "lng": 47.9774
+ },
+ {
+  "nameAr": "المنامة",
+  "countryCode": "BH",
+  "lat": 26.2285,
+  "lng": 50.586
+ },
+ {
+  "nameAr": "مسقط",
+  "countryCode": "OM",
+  "lat": 23.588,
+  "lng": 58.3829
+ },
+ {
+  "nameAr": "صنعاء",
+  "countryCode": "YE",
+  "lat": 15.3694,
+  "lng": 44.191
+ },
+ {
+  "nameAr": "بغداد",
+  "countryCode": "IQ",
+  "lat": 33.3152,
+  "lng": 44.3661
+ },
+ {
+  "nameAr": "دمشق",
+  "countryCode": "SY",
+  "lat": 33.5138,
+  "lng": 36.2765
+ },
+ {
+  "nameAr": "بيروت",
+  "countryCode": "LB",
+  "lat": 33.8938,
+  "lng": 35.5018
+ },
+ {
+  "nameAr": "عمّان",
+  "countryCode": "JO",
+  "lat": 31.9454,
+  "lng": 35.9284
+ },
+ {
+  "nameAr": "القدس",
+  "countryCode": "PS",
+  "lat": 31.7683,
+  "lng": 35.2137
+ },
+ {
+  "nameAr": "غزة",
+  "countryCode": "PS",
+  "lat": 31.5017,
+  "lng": 34.4668
+ },
+ {
+  "nameAr": "الخرطوم",
+  "countryCode": "SD",
+  "lat": 15.5007,
+  "lng": 32.5599
+ },
+ {
+  "nameAr": "طرابلس",
+  "countryCode": "LY",
+  "lat": 32.8872,
+  "lng": 13.1913
+ },
+ {
+  "nameAr": "تونس",
+  "countryCode": "TN",
+  "lat": 36.8065,
+  "lng": 10.1815
+ },
+ {
+  "nameAr": "الجزائر",
+  "countryCode": "DZ",
+  "lat": 36.7538,
+  "lng": 3.0588
+ },
+ {
+  "nameAr": "الرباط",
+  "countryCode": "MA",
+  "lat": 34.0209,
+  "lng": -6.8416
+ },
+ {
+  "nameAr": "الدار البيضاء",
+  "countryCode": "MA",
+  "lat": 33.5731,
+  "lng": -7.5898
+ },
+ {
+  "nameAr": "نواكشوط",
+  "countryCode": "MR",
+  "lat": 18.0735,
+  "lng": -15.9582
+ },
+ {
+  "nameAr": "إسطنبول",
+  "countryCode": "TR",
+  "lat": 41.0082,
+  "lng": 28.9784
+ },
+ {
+  "nameAr": "أنقرة",
+  "countryCode": "TR",
+  "lat": 39.9334,
+  "lng": 32.8597
+ },
+ {
+  "nameAr": "طهران",
+  "countryCode": "IR",
+  "lat": 35.6892,
+  "lng": 51.389
+ },
+ {
+  "nameAr": "كراتشي",
+  "countryCode": "PK",
+  "lat": 24.8607,
+  "lng": 67.0011
+ },
+ {
+  "nameAr": "إسلام آباد",
+  "countryCode": "PK",
+  "lat": 33.6844,
+  "lng": 73.0479
+ },
+ {
+  "nameAr": "دكا",
+  "countryCode": "BD",
+  "lat": 23.8103,
+  "lng": 90.4125
+ },
+ {
+  "nameAr": "جاكرتا",
+  "countryCode": "ID",
+  "lat": -6.2088,
+  "lng": 106.8456
+ },
+ {
+  "nameAr": "كوالالمبور",
+  "countryCode": "MY",
+  "lat": 3.139,
+  "lng": 101.6869
+ },
+ {
+  "nameAr": "لندن",
+  "countryCode": "GB",
+  "lat": 51.5074,
+  "lng": -0.1278
+ },
+ {
+  "nameAr": "باريس",
+  "countryCode": "FR",
+  "lat": 48.8566,
+  "lng": 2.3522
+ },
+ {
+  "nameAr": "برلين",
+  "countryCode": "DE",
+  "lat": 52.52,
+  "lng": 13.405
+ },
+ {
+  "nameAr": "نيويورك",
+  "countryCode": "US",
+  "lat": 40.7128,
+  "lng": -74.006
+ },
+ {
+  "nameAr": "تورنتو",
+  "countryCode": "CA",
+  "lat": 43.6532,
+  "lng": -79.3832
+ }
+]

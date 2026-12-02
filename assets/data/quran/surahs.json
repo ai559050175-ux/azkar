@@ -1,0 +1,686 @@
+[
+ {
+  "number": 1,
+  "nameAr": "الفاتحة",
+  "ayahCount": 7,
+  "isMakki": true
+ },
+ {
+  "number": 2,
+  "nameAr": "البقرة",
+  "ayahCount": 286,
+  "isMakki": false
+ },
+ {
+  "number": 3,
+  "nameAr": "آل عمران",
+  "ayahCount": 200,
+  "isMakki": false
+ },
+ {
+  "number": 4,
+  "nameAr": "النساء",
+  "ayahCount": 176,
+  "isMakki": false
+ },
+ {
+  "number": 5,
+  "nameAr": "المائدة",
+  "ayahCount": 120,
+  "isMakki": false
+ },
+ {
+  "number": 6,
+  "nameAr": "الأنعام",
+  "ayahCount": 165,
+  "isMakki": true
+ },
+ {
+  "number": 7,
+  "nameAr": "الأعراف",
+  "ayahCount": 206,
+  "isMakki": true
+ },
+ {
+  "number": 8,
+  "nameAr": "الأنفال",
+  "ayahCount": 75,
+  "isMakki": false
+ },
+ {
+  "number": 9,
+  "nameAr": "التوبة",
+  "ayahCount": 129,
+  "isMakki": false
+ },
+ {
+  "number": 10,
+  "nameAr": "يونس",
+  "ayahCount": 109,
+  "isMakki": true
+ },
+ {
+  "number": 11,
+  "nameAr": "هود",
+  "ayahCount": 123,
+  "isMakki": true
+ },
+ {
+  "number": 12,
+  "nameAr": "يوسف",
+  "ayahCount": 111,
+  "isMakki": true
+ },
+ {
+  "number": 13,
+  "nameAr": "الرعد",
+  "ayahCount": 43,
+  "isMakki": false
+ },
+ {
+  "number": 14,
+  "nameAr": "إبراهيم",
+  "ayahCount": 52,
+  "isMakki": true
+ },
+ {
+  "number": 15,
+  "nameAr": "الحجر",
+  "ayahCount": 99,
+  "isMakki": true
+ },
+ {
+  "number": 16,
+  "nameAr": "النحل",
+  "ayahCount": 128,
+  "isMakki": true
+ },
+ {
+  "number": 17,
+  "nameAr": "الإسراء",
+  "ayahCount": 111,
+  "isMakki": true
+ },
+ {
+  "number": 18,
+  "nameAr": "الكهف",
+  "ayahCount": 110,
+  "isMakki": true
+ },
+ {
+  "number": 19,
+  "nameAr": "مريم",
+  "ayahCount": 98,
+  "isMakki": true
+ },
+ {
+  "number": 20,
+  "nameAr": "طه",
+  "ayahCount": 135,
+  "isMakki": true
+ },
+ {
+  "number": 21,
+  "nameAr": "الأنبياء",
+  "ayahCount": 112,
+  "isMakki": true
+ },
+ {
+  "number": 22,
+  "nameAr": "الحج",
+  "ayahCount": 78,
+  "isMakki": false
+ },
+ {
+  "number": 23,
+  "nameAr": "المؤمنون",
+  "ayahCount": 118,
+  "isMakki": true
+ },
+ {
+  "number": 24,
+  "nameAr": "النور",
+  "ayahCount": 64,
+  "isMakki": false
+ },
+ {
+  "number": 25,
+  "nameAr": "الفرقان",
+  "ayahCount": 77,
+  "isMakki": true
+ },
+ {
+  "number": 26,
+  "nameAr": "الشعراء",
+  "ayahCount": 227,
+  "isMakki": true
+ },
+ {
+  "number": 27,
+  "nameAr": "النمل",
+  "ayahCount": 93,
+  "isMakki": true
+ },
+ {
+  "number": 28,
+  "nameAr": "القصص",
+  "ayahCount": 88,
+  "isMakki": true
+ },
+ {
+  "number": 29,
+  "nameAr": "العنكبوت",
+  "ayahCount": 69,
+  "isMakki": true
+ },
+ {
+  "number": 30,
+  "nameAr": "الروم",
+  "ayahCount": 60,
+  "isMakki": true
+ },
+ {
+  "number": 31,
+  "nameAr": "لقمان",
+  "ayahCount": 34,
+  "isMakki": true
+ },
+ {
+  "number": 32,
+  "nameAr": "السجدة",
+  "ayahCount": 30,
+  "isMakki": true
+ },
+ {
+  "number": 33,
+  "nameAr": "الأحزاب",
+  "ayahCount": 73,
+  "isMakki": false
+ },
+ {
+  "number": 34,
+  "nameAr": "سبإ",
+  "ayahCount": 54,
+  "isMakki": true
+ },
+ {
+  "number": 35,
+  "nameAr": "فاطر",
+  "ayahCount": 45,
+  "isMakki": true
+ },
+ {
+  "number": 36,
+  "nameAr": "يس",
+  "ayahCount": 83,
+  "isMakki": true
+ },
+ {
+  "number": 37,
+  "nameAr": "الصافات",
+  "ayahCount": 182,
+  "isMakki": true
+ },
+ {
+  "number": 38,
+  "nameAr": "ص",
+  "ayahCount": 88,
+  "isMakki": true
+ },
+ {
+  "number": 39,
+  "nameAr": "الزمر",
+  "ayahCount": 75,
+  "isMakki": true
+ },
+ {
+  "number": 40,
+  "nameAr": "غافر",
+  "ayahCount": 85,
+  "isMakki": true
+ },
+ {
+  "number": 41,
+  "nameAr": "فصلت",
+  "ayahCount": 54,
+  "isMakki": true
+ },
+ {
+  "number": 42,
+  "nameAr": "الشورى",
+  "ayahCount": 53,
+  "isMakki": true
+ },
+ {
+  "number": 43,
+  "nameAr": "الزخرف",
+  "ayahCount": 89,
+  "isMakki": true
+ },
+ {
+  "number": 44,
+  "nameAr": "الدخان",
+  "ayahCount": 59,
+  "isMakki": true
+ },
+ {
+  "number": 45,
+  "nameAr": "الجاثية",
+  "ayahCount": 37,
+  "isMakki": true
+ },
+ {
+  "number": 46,
+  "nameAr": "الأحقاف",
+  "ayahCount": 35,
+  "isMakki": true
+ },
+ {
+  "number": 47,
+  "nameAr": "محمد",
+  "ayahCount": 38,
+  "isMakki": false
+ },
+ {
+  "number": 48,
+  "nameAr": "الفتح",
+  "ayahCount": 29,
+  "isMakki": false
+ },
+ {
+  "number": 49,
+  "nameAr": "الحجرات",
+  "ayahCount": 18,
+  "isMakki": false
+ },
+ {
+  "number": 50,
+  "nameAr": "ق",
+  "ayahCount": 45,
+  "isMakki": true
+ },
+ {
+  "number": 51,
+  "nameAr": "الذاريات",
+  "ayahCount": 60,
+  "isMakki": true
+ },
+ {
+  "number": 52,
+  "nameAr": "الطور",
+  "ayahCount": 49,
+  "isMakki": true
+ },
+ {
+  "number": 53,
+  "nameAr": "النجم",
+  "ayahCount": 62,
+  "isMakki": true
+ },
+ {
+  "number": 54,
+  "nameAr": "القمر",
+  "ayahCount": 55,
+  "isMakki": true
+ },
+ {
+  "number": 55,
+  "nameAr": "الرحمن",
+  "ayahCount": 78,
+  "isMakki": false
+ },
+ {
+  "number": 56,
+  "nameAr": "الواقعة",
+  "ayahCount": 96,
+  "isMakki": true
+ },
+ {
+  "number": 57,
+  "nameAr": "الحديد",
+  "ayahCount": 29,
+  "isMakki": false
+ },
+ {
+  "number": 58,
+  "nameAr": "المجادلة",
+  "ayahCount": 22,
+  "isMakki": false
+ },
+ {
+  "number": 59,
+  "nameAr": "الحشر",
+  "ayahCount": 24,
+  "isMakki": false
+ },
+ {
+  "number": 60,
+  "nameAr": "الممتحنة",
+  "ayahCount": 13,
+  "isMakki": false
+ },
+ {
+  "number": 61,
+  "nameAr": "الصف",
+  "ayahCount": 14,
+  "isMakki": false
+ },
+ {
+  "number": 62,
+  "nameAr": "الجمعة",
+  "ayahCount": 11,
+  "isMakki": false
+ },
+ {
+  "number": 63,
+  "nameAr": "المنافقون",
+  "ayahCount": 11,
+  "isMakki": false
+ },
+ {
+  "number": 64,
+  "nameAr": "التغابن",
+  "ayahCount": 18,
+  "isMakki": false
+ },
+ {
+  "number": 65,
+  "nameAr": "الطلاق",
+  "ayahCount": 12,
+  "isMakki": false
+ },
+ {
+  "number": 66,
+  "nameAr": "التحريم",
+  "ayahCount": 12,
+  "isMakki": false
+ },
+ {
+  "number": 67,
+  "nameAr": "الملك",
+  "ayahCount": 30,
+  "isMakki": true
+ },
+ {
+  "number": 68,
+  "nameAr": "القلم",
+  "ayahCount": 52,
+  "isMakki": true
+ },
+ {
+  "number": 69,
+  "nameAr": "الحاقة",
+  "ayahCount": 52,
+  "isMakki": true
+ },
+ {
+  "number": 70,
+  "nameAr": "المعارج",
+  "ayahCount": 44,
+  "isMakki": true
+ },
+ {
+  "number": 71,
+  "nameAr": "نوح",
+  "ayahCount": 28,
+  "isMakki": true
+ },
+ {
+  "number": 72,
+  "nameAr": "الجن",
+  "ayahCount": 28,
+  "isMakki": true
+ },
+ {
+  "number": 73,
+  "nameAr": "المزمل",
+  "ayahCount": 20,
+  "isMakki": true
+ },
+ {
+  "number": 74,
+  "nameAr": "المدثر",
+  "ayahCount": 56,
+  "isMakki": true
+ },
+ {
+  "number": 75,
+  "nameAr": "القيامة",
+  "ayahCount": 40,
+  "isMakki": true
+ },
+ {
+  "number": 76,
+  "nameAr": "الانسان",
+  "ayahCount": 31,
+  "isMakki": false
+ },
+ {
+  "number": 77,
+  "nameAr": "المرسلات",
+  "ayahCount": 50,
+  "isMakki": true
+ },
+ {
+  "number": 78,
+  "nameAr": "النبإ",
+  "ayahCount": 40,
+  "isMakki": true
+ },
+ {
+  "number": 79,
+  "nameAr": "النازعات",
+  "ayahCount": 46,
+  "isMakki": true
+ },
+ {
+  "number": 80,
+  "nameAr": "عبس",
+  "ayahCount": 42,
+  "isMakki": true
+ },
+ {
+  "number": 81,
+  "nameAr": "التكوير",
+  "ayahCount": 29,
+  "isMakki": true
+ },
+ {
+  "number": 82,
+  "nameAr": "الإنفطار",
+  "ayahCount": 19,
+  "isMakki": true
+ },
+ {
+  "number": 83,
+  "nameAr": "المطففين",
+  "ayahCount": 36,
+  "isMakki": true
+ },
+ {
+  "number": 84,
+  "nameAr": "الإنشقاق",
+  "ayahCount": 25,
+  "isMakki": true
+ },
+ {
+  "number": 85,
+  "nameAr": "البروج",
+  "ayahCount": 22,
+  "isMakki": true
+ },
+ {
+  "number": 86,
+  "nameAr": "الطارق",
+  "ayahCount": 17,
+  "isMakki": true
+ },
+ {
+  "number": 87,
+  "nameAr": "الأعلى",
+  "ayahCount": 19,
+  "isMakki": true
+ },
+ {
+  "number": 88,
+  "nameAr": "الغاشية",
+  "ayahCount": 26,
+  "isMakki": true
+ },
+ {
+  "number": 89,
+  "nameAr": "الفجر",
+  "ayahCount": 30,
+  "isMakki": true
+ },
+ {
+  "number": 90,
+  "nameAr": "البلد",
+  "ayahCount": 20,
+  "isMakki": true
+ },
+ {
+  "number": 91,
+  "nameAr": "الشمس",
+  "ayahCount": 15,
+  "isMakki": true
+ },
+ {
+  "number": 92,
+  "nameAr": "الليل",
+  "ayahCount": 21,
+  "isMakki": true
+ },
+ {
+  "number": 93,
+  "nameAr": "الضحى",
+  "ayahCount": 11,
+  "isMakki": true
+ },
+ {
+  "number": 94,
+  "nameAr": "الشرح",
+  "ayahCount": 8,
+  "isMakki": true
+ },
+ {
+  "number": 95,
+  "nameAr": "التين",
+  "ayahCount": 8,
+  "isMakki": true
+ },
+ {
+  "number": 96,
+  "nameAr": "العلق",
+  "ayahCount": 19,
+  "isMakki": true
+ },
+ {
+  "number": 97,
+  "nameAr": "القدر",
+  "ayahCount": 5,
+  "isMakki": true
+ },
+ {
+  "number": 98,
+  "nameAr": "البينة",
+  "ayahCount": 8,
+  "isMakki": false
+ },
+ {
+  "number": 99,
+  "nameAr": "الزلزلة",
+  "ayahCount": 8,
+  "isMakki": false
+ },
+ {
+  "number": 100,
+  "nameAr": "العاديات",
+  "ayahCount": 11,
+  "isMakki": true
+ },
+ {
+  "number": 101,
+  "nameAr": "القارعة",
+  "ayahCount": 11,
+  "isMakki": true
+ },
+ {
+  "number": 102,
+  "nameAr": "التكاثر",
+  "ayahCount": 8,
+  "isMakki": true
+ },
+ {
+  "number": 103,
+  "nameAr": "العصر",
+  "ayahCount": 3,
+  "isMakki": true
+ },
+ {
+  "number": 104,
+  "nameAr": "الهمزة",
+  "ayahCount": 9,
+  "isMakki": true
+ },
+ {
+  "number": 105,
+  "nameAr": "الفيل",
+  "ayahCount": 5,
+  "isMakki": true
+ },
+ {
+  "number": 106,
+  "nameAr": "قريش",
+  "ayahCount": 4,
+  "isMakki": true
+ },
+ {
+  "number": 107,
+  "nameAr": "الماعون",
+  "ayahCount": 7,
+  "isMakki": true
+ },
+ {
+  "number": 108,
+  "nameAr": "الكوثر",
+  "ayahCount": 3,
+  "isMakki": true
+ },
+ {
+  "number": 109,
+  "nameAr": "الكافرون",
+  "ayahCount": 6,
+  "isMakki": true
+ },
+ {
+  "number": 110,
+  "nameAr": "النصر",
+  "ayahCount": 3,
+  "isMakki": false
+ },
+ {
+  "number": 111,
+  "nameAr": "المسد",
+  "ayahCount": 5,
+  "isMakki": true
+ },
+ {
+  "number": 112,
+  "nameAr": "الإخلاص",
+  "ayahCount": 4,
+  "isMakki": true
+ },
+ {
+  "number": 113,
+  "nameAr": "الفلق",
+  "ayahCount": 5,
+  "isMakki": true
+ },
+ {
+  "number": 114,
+  "nameAr": "الناس",
+  "ayahCount": 6,
+  "isMakki": true
+ }
+]

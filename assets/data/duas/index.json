@@ -1,0 +1,20 @@
+[
+ {
+  "id": "quran",
+  "title": "أدعية من القرآن",
+  "file": "quran_duas.json",
+  "available": true
+ },
+ {
+  "id": "sunnah",
+  "title": "أدعية من السنة",
+  "file": "",
+  "available": false
+ },
+ {
+  "id": "general",
+  "title": "أدعية شاملة",
+  "file": "",
+  "available": false
+ }
+]

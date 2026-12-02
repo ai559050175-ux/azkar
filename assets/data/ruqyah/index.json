@@ -1,0 +1,14 @@
+[
+ {
+  "id": "quran",
+  "title": "رقية من القرآن",
+  "file": "quran_ruqyah.json",
+  "available": true
+ },
+ {
+  "id": "sunnah",
+  "title": "رقية من السنة",
+  "file": "sunnah_ruqyah.json",
+  "available": true
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {
+  "id": "morning",
+  "title": "أذكار الصباح",
+  "file": "morning.json"
+ },
+ {
+  "id": "evening",
+  "title": "أذكار المساء",
+  "file": "evening.json"
+ }
+]
